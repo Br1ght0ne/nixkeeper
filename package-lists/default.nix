@@ -3,7 +3,7 @@
   # meta.maintainers is tracked automatically (the page's "maintained" list).
   maintainers = [
     # keep-sorted start
-    "iedame"
+    "Br1ght0ne"
     # keep-sorted end
   ];
 
