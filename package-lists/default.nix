@@ -19,7 +19,7 @@
     extra = import ./extra-packages.nix;
 
     # NixOS/Gaming Team Packages: also the Gaming team's (?team=Gaming)
-    gaming = import ./gaming.nix;
+    # gaming = import ./gaming.nix;
   };
 
   # Where to look for new releases of some tracked packages, on top of
